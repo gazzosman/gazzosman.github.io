@@ -20,4 +20,4 @@ Then open `http://localhost:8000`.
 
 ## Published site
 
-The site is published at [https://gazzosman.github.io/MyProject/](https://gazzosman.github.io/MyProject/).
+The site is published at [https://gazzosman.github.io/](https://gazzosman.github.io/).
